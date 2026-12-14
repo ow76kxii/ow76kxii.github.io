@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小兄弟的一柱擎天的照片_活力曲线拍摄指南_状态记录与光影赏析</title>
+<meta name="description" content="小兄弟的一柱擎天的照片主题站，汇集状态记录、光影赏析、拍摄技巧与自律生活建议，帮助每一位爱好者拍出自然有质感的成长记录照片。">
+<meta name="keywords" content="小兄弟的一柱擎天的照片,状态记录,光影赏析,拍摄技巧,自律生活">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="小兄弟的一柱擎天的照片_活力曲线拍摄指南_状态记录与光影赏析">
+<meta property="og:description" content="小兄弟的一柱擎天的照片主题站，汇集状态记录、光影赏析、拍摄技巧与自律生活建议，帮助每一位爱好者拍出自然有质感的成长记录照片。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0f4c9c;
+  --brand-soft:#e7f0fe;
+  --accent:#e8734a;
+  --accent-soft:#fdf0ea;
+  --ink:#152238;
+  --ink-2:#3d4b62;
+  --ink-3:#6b7a90;
+  --bg:#f6f8fc;
+  --surface:#ffffff;
+  --line:#dfe6f2;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(21,34,56,.08);
+  --shadow-hover:0 14px 36px rgba(21,34,56,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.1rem;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;min-height:64px;}
+.logo{
+  font-weight:800;font-size:1.06rem;letter-spacing:.02em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),#49a0ff);
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:900;
+}
+nav.main{flex:1 1 auto;}
+nav.main ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;justify-content:flex-end;flex-wrap:wrap;
+}
+nav.main a{
+  display:block;padding:.5rem .78rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+}
+nav.main a:hover,nav.main a:focus{background:var(--brand-soft);color:var(--brand-dark);}
+nav.main a[aria-current="true"]{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  background:radial-gradient(1200px 500px at 15% -10%,#dcebff 0%,transparent 60%),
+             radial-gradient(900px 420px at 100% 0%,#ffe9de 0%,transparent 55%),
+             linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.6rem);line-height:1.32;margin:.4rem 0 1rem;letter-spacing:.01em;}
+.hero h1 span{color:var(--brand-dark);}
+.hero .kicker{
+  display:inline-block;background:var(--accent-soft);color:#a8401c;
+  border-radius:999px;padding:.25rem .8rem;font-size:.82rem;font-weight:700;letter-spacing:.04em;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.3rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  background:var(--brand);color:#fff;
+}
+.btn:hover,.btn:focus{background:var(--brand-dark);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow-hover);}
+.btn.ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn.ghost:hover,.btn.ghost:focus{background:var(--brand-soft);color:var(--brand-dark);}
+.hero figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;}
+.hero figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero figcaption{font-size:.82rem;color:var(--ink-3);padding:.6rem .9rem;}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.7rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem;}
+.stat b{display:block;font-size:1.32rem;color:var(--brand-dark);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-3);}
+
+/* Sections */
+section{padding:3rem 0;}
+section h2{font-size:clamp(1.32rem,3vw,1.85rem);margin:0 0 .5rem;letter-spacing:.01em;}
+section .sub{color:var(--ink-3);margin:0 0 1.8rem;font-size:.96rem;}
+.section-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.4rem;}
+
+/* Cards */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(3,1fr);}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c7d8f5;}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft);}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .thumb img{transform:scale(1.05);}
+.card .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card .tagline{font-size:.76rem;font-weight:700;color:var(--accent);letter-spacing:.05em;}
+.card h3{margin:0;font-size:1.06rem;}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem;}
+.card .meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.6rem;font-size:.82rem;color:var(--ink-3);}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:var(--bg);border:1px solid var(--line);
+  border-radius:999px;padding:.28rem .68rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;font-weight:600;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.icon-btn:hover,.icon-btn:focus{background:var(--brand-soft);border-color:#b9d2f7;color:var(--brand-dark);}
+.icon-btn.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.icon-btn.liked{background:var(--accent);color:#fff;border-color:var(--accent);}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s ease;
+}
+.chip:hover,.chip:focus{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;min-width:200px;}
+.search-box input{
+  flex:1 1 auto;padding:.55rem .85rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.92rem;color:var(--ink);background:#fff;font-family:inherit;
+}
+.search-box input::placeholder{color:#9aa8bd;}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.14);}
+.hint{font-size:.86rem;color:var(--ink-3);min-height:1.4em;}
+
+/* Feature / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:1.8rem;align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);}
+.split figure img{width:100%;aspect-ratio:5/4;object-fit:cover;}
+.split figcaption{font-size:.8rem;color:var(--ink-3);padding:.55rem .85rem;background:#fff;}
+.rich-list{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.75rem;}
+.rich-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2);}
+.rich-list .mark{
+  flex:0 0 auto;width:24px;height:24px;border-radius:8px;background:var(--brand-soft);
+  color:var(--brand-dark);display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.2rem;
+}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;}
+.step .no{
+  width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#4da3ff);
+  color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;margin-bottom:.65rem;
+}
+.step h3{font-size:1rem;margin:0 0 .35rem;}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-item button:hover{background:var(--brand-soft);}
+.faq-item .ans{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.93rem;}
+.faq-item .ans p{margin:0;padding:0 1.1rem 1.05rem;}
+.faq-item.open .ans{max-height:420px;}
+.faq-item .plus{color:var(--brand);transition:transform .25s ease;font-size:1.1rem;}
+.faq-item.open .plus{transform:rotate(45deg);}
+
+/* Notes / timeline */
+.notes{display:grid;gap:1rem;}
+.note{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:14px;
+  padding:1rem 1.2rem;box-shadow:0 3px 14px rgba(21,34,56,.05);
+}
+.note h3{font-size:1.02rem;margin:0 0 .3rem;}
+.note p{margin:0;color:var(--ink-2);font-size:.93rem;}
+.note time{font-size:.8rem;color:var(--ink-3);font-weight:700;letter-spacing:.03em;}
+
+/* Highlights band */
+.band{
+  background:linear-gradient(135deg,#0f4c9c,#1f6feb 55%,#3f8bff);
+  color:#fff;border-radius:20px;padding:2.2rem 1.6rem;box-shadow:var(--shadow);
+}
+.band h2{color:#fff;margin-bottom:.4rem;}
+.band p{color:#e4eeff;margin:0 0 1.4rem;font-size:.98rem;}
+.band .grid{gap:1rem;}
+.band .card{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.24);color:#fff;}
+.band .card:hover{background:rgba(255,255,255,.18);}
+.band .card h3{color:#fff;}
+.band .card p{color:#dbe8ff;}
+.band .card .tagline{color:#ffc9ac;}
+
+/* Footer */
+footer.site{background:#0d1b30;color:#b9c6d9;padding:2.6rem 0 1.6rem;margin-top:2rem;}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer.site p{margin:0 0 .6rem;font-size:.9rem;color:#9fb0c6;}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+footer.site ul a{color:#b9c6d9;font-size:.9rem;}
+footer.site ul a:hover{color:#fff;}
+footer.site .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8296ae;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:#152238;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);z-index:80;opacity:0;transition:transform .3s ease,opacity .3s ease;
+  pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1;}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.15rem;font-weight:800;
+  box-shadow:var(--shadow-hover);opacity:0;visibility:hidden;transition:opacity .25s ease,transform .25s ease;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(13,27,48,.55);display:none;place-items:center;padding:1.2rem;z-index:90;
+  backdrop-filter:blur(3px);
+}
+.modal.open{display:grid;}
+.modal .panel{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.4rem 1.5rem;box-shadow:var(--shadow-hover);
+  max-height:85vh;overflow:auto;
+}
+.modal h3{margin:0 0 .5rem;font-size:1.15rem;}
+.modal p{color:var(--ink-2);font-size:.93rem;}
+.modal .close{float:right;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:.25rem .6rem;cursor:pointer;font-weight:700;color:var(--ink-2);}
+.modal form{display:grid;gap:.7rem;margin-top:.8rem;}
+.modal label{font-size:.86rem;font-weight:700;color:var(--ink-2);}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem;color:var(--ink);
+}
+.modal textarea{min-height:96px;resize:vertical;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  footer.site .cols{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1.1rem 1rem;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;align-items:stretch;gap:.15rem;}
+  nav.main a{padding:.7rem .8rem;}
+  section{padding:2.2rem 0;}
+  .grid{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr;gap:.6rem;}
+  .steps{grid-template-columns:1fr;}
+  footer.site .cols{grid-template-columns:1fr;}
+  .band{padding:1.6rem 1.1rem;border-radius:16px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="小兄弟的一柱擎天的照片 首页">
+      <span class="dot" aria-hidden="true">柱</span>
+      <span>小兄弟的一柱擎天的照片</span>
+    </a>
+    <nav class="main" id="primary-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#picks" class="nav-link">精选影像</a></li>
+        <li><a href="#craft" class="nav-link">光影技法</a></li>
+        <li><a href="#steps" class="nav-link">四步流程</a></li>
+        <li><a href="#journal" class="nav-link">记录日志</a></li>
+        <li><a href="#faq" class="nav-link">常见问答</a></li>
+        <li><a href="#join" class="nav-link">加入我们</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primary-nav">菜单</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">状态影像 · 自律生活 · 光影记录</span>
+        <h1>把每一次<span>小兄弟的一柱擎天的照片</span>，拍成值得回看的成长档案</h1>
+        <p class="lead">这是一个专注“小兄弟的一柱擎天的照片”的记录与赏析社区。我们讨论光线怎么打、角度怎么选、状态怎么养，也讨论照片背后那份持续练习、规律作息与从容心态。无论你刚开始尝试，还是已经拍了上百张，这里都有可以带走的方法与灵感。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#picks">浏览精选影像</a>
+          <a class="btn ghost" href="#craft">学习方法清单</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>1,280+</b><span>已归档的拍摄练习记录</span></div>
+          <div class="stat"><b>96%</b><span>读者反馈构图更稳更自然</span></div>
+          <div class="stat"><b>4</b><span>核心环节，新手当天可上手</span></div>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="冷调侧逆光下的山峰与静谧天空，象征小兄弟的一柱擎天的照片中挺拔向上的构图意象" loading="lazy">
+        <figcaption>侧逆光让轮廓更立体，也让“小兄弟的一柱擎天的照片”这一主题的挺拔感被自然强调。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="picks">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>精选影像：不同光线下的状态样本</h2>
+          <p class="sub">按主题筛选，也可以直接搜索标题与关键词。每张作品都附带可复用的拍摄提示。</p>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="light">光影</button>
+        <button class="chip" data-filter="angle">角度</button>
+        <button class="chip" data-filter="compose">构图</button>
+        <button class="chip" data-filter="habit">习惯</button>
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索影像主题</label>
+          <input id="searchInput" type="search" placeholder="搜索：逆光、低角度、晨间、自律……">
+        </div>
+      </div>
+      <p class="hint" id="filterHint" role="status">共 6 组样本，当前显示全部。</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="light" data-key="逆光 晨间 侧光 光影">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="清晨斜射的暖色侧光落在岩石表面，演示小兄弟的一柱擎天的照片中逆光轮廓的层次处理" loading="lazy"></div>
+          <div class="body">
+            <span class="tagline">光影 / 晨间</span>
+            <h3>清晨侧逆光，轮廓先说话</h3>
+            <p>把光源放低，让边缘多一层亮线，主体轮廓立刻清晰，这是“小兄弟的一柱擎天的照片”最稳妥的开场方式。</p>
+            <div class="meta">
+              <button class="icon-btn like-btn" data-count="128" aria-pressed="false">♡ 128</button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="angle" data-key="低角度 仰拍 视角 角度">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="低角度仰拍的林木与雾气，对应小兄弟的一柱擎天的照片里强调向上延伸的取景思路" loading="lazy"></div>
+          <div class="body">
+            <span class="tagline">角度 / 仰拍</span>
+            <h3>低机位仰拍，让线条向上延伸</h3>
+            <p>机位越接近地面，纵向张力越强；配合简化的背景，画面重心稳而不飘，适合记录挺拔向上的状态。</p>
+            <div class="meta">
+              <button class="icon-btn like-btn" data-count="96" aria-pressed="false">♡ 96</button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="compose" data-key="构图 留白 三分法 前景">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="三分法构图的林地画面，前景虚化、主体居右，说明小兄弟的一柱擎天的照片中的留白比例" loading="lazy"></div>
+          <div class="body">
+            <span class="tagline">构图 / 留白</span>
+            <h3>三分法加留白，呼吸感刚刚好</h3>
+            <p>主体放在三分线上、上方留出空间，照片会显得从容。留白不是空，是给观者留出想象的位置。</p>
+            <div class="meta">
+              <button class="icon-btn like-btn" data-count="154" aria-pressed="false">♡ 154</button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="habit" data-key="习惯 自律 作息 复盘">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=70" alt="晨间户外拉伸练习的场景，展示规律作息如何支撑更稳定的小兄弟的一柱擎天的照片记录" loading="lazy"></div>
+          <div class="body">
+            <span class="tagline">习惯 / 自律</span>
+            <h3>稳定作息，是照片稳定输出的前提</h3>
+            <p>固定起床时间、保证睡眠、减少无效熬夜，状态自然更稳定；拍出来的照片也更耐看、更容易复盘。</p>
+            <div class="meta">
+              <button class="icon-btn like-btn" data-count="87" aria-pressed="false">♡ 87</button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="light" data-key="光影 柔和 阴天 散射光">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=800&q=70" alt="阴天散射光下的山景，示范小兄弟的一柱擎天的照片在柔和光线中的干净背景处理" loading="lazy"></div>
+          <div class="body">
+            <span class="tagline">光影 / 散射光</span>
+            <h3>阴天散射光，细节更干净</h3>
+            <p>柔和光线没有硬阴影，肤色与材质过渡自然。很多被反复收藏的作品，其实都拍在看似普通的天气里。</p>
+            <div class="meta">
+              <button class="icon-btn like-btn" data-count="110" aria-pressed="false">♡ 110</button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="angle" data-key="角度 平视 正面 对称">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="平视正面拍摄的山脊线条，展示小兄弟的一柱擎天的照片中对称稳重的中轴构图" loading="lazy"></div>
+          <div class="body">
+            <span class="tagline">角度 / 平视</span>
+            <h3>平视正面，最克制的表达</h3>
+            <p>机位与主体同高、画面沿中轴对称，照片会传递一种安定感。想少出错，就从这组参数开始练。</p>
+            <div class="meta">
+              <button class="icon-btn like-btn" data-count="73" aria-pressed="false">♡ 73</button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="wrap split">
+      <div>
+        <h2>光影技法：一组小兄弟的一柱擎天的照片的通用法则</h2>
+        <p class="sub">把方法拆成可执行的检查项，拍之前扫一眼，成功率会明显提高。</p>
+        <p>一张让人愿意停下来看的小兄弟的一柱擎天的照片，通常不是靠器材取胜，而是靠三个决定：光线有没有塑形、角度有没有说明姿态、背景有没有喧宾夺主。我们发现，身边九成的失败案例都不是“拍得不好”，而是“拍之前没想清楚”。</p>
+        <ul class="rich-list">
+          <li><span class="mark">1</span><div><strong>先找光，再找景。</strong>让主光从侧后 45° 打进来，轮廓线自然出现；顶光与正面强光则容易把细节压平。</div></li>
+          <li><span class="mark">2</span><div><strong>机位决定气质。</strong>低机位强调纵向与力量感，平视强调踏实与可信，轻微俯拍则显得轻松日常。</div></li>
+          <li><span class="mark">3</span><div><strong>背景只留一个信息。</strong>纯色墙面、远处山线、单一窗光都行，让主体成为画面里唯一的主角。</div></li>
+          <li><span class="mark">4</span><div><strong>让状态先到位。</strong>开拍前调整呼吸、放松肩颈、找到自然的站姿，照片里的从容感是练出来的。</div></li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=900&q=70" alt="树林间穿过的柔和光束，示意小兄弟的一柱擎天的照片里如何利用侧逆光勾勒主体边缘" loading="lazy">
+        <figcaption>光穿过缝隙形成的层次，比任何滤镜都更能说明“挺拔”这件事。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <h2>四步流程：从准备到归档</h2>
+      <p class="sub">这套流程在社区里被反复验证，新手照着做，当天就能拿到第一批可用的记录。</p>
+      <div class="steps">
+        <div class="step">
+          <div class="no">01</div>
+          <h3>准备与状态调整</h3>
+          <p>提前一晚保证睡眠，开拍前做几分钟拉伸，让身形舒展。状态稳定，小兄弟的一柱擎天的照片才会自然、不僵硬。</p>
+        </div>
+        <div class="step">
+          <div class="no">02</div>
+          <h3>布光与场景选择</h3>
+          <p>优先选择侧逆光或柔和散射光，避开杂乱反光面。落地窗、清晨户外、纯色墙面都是稳妥的场景。</p>
+        </div>
+        <div class="step">
+          <div class="no">03</div>
+          <h3>引导与抓拍</h3>
+          <p>先摆好大致机位，再让主体自然呼吸，连续拍摄后挑出最松弛的一张。抓拍往往比摆拍更有说服力。</p>
+        </div>
+        <div class="step">
+          <div class="no">04</div>
+          <h3>筛选与归档</h3>
+          <p>按日期、光线、角度三个维度整理，坚持每周回看一次。长期归档会让你的进步肉眼可见。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal">
+    <div class="wrap">
+      <h2>记录日志：社区里的近期动态</h2>
+      <p class="sub">真实场景下的经验分享，覆盖光线、角度、习惯与复盘方法。</p>
+      <div class="notes">
+        <div class="note">
+          <h3>晨间逆光练习，第二次成功率提高明显</h3>
+          <time datetime="2026-11-21">2026 年 11 月 21 日</time>
+          <p>把拍摄时间提前到日出后二十分钟，光线更软。这次重点练“小兄弟的一柱擎天的照片”里的轮廓层次，把机位降到半蹲高度，主体边缘立刻多了一道亮线，画面干净了很多。</p>
+        </div>
+        <div class="note">
+          <h3>背景简化后，照片的注意力终于集中了</h3>
+          <time datetime="2026-11-09">2026 年 11 月 9 日</time>
+          <p>之前的边角和杂物让画面很吵。换成单一的浅灰墙面之后，同样的动作和姿势，照片的完成度提升了一个档次。这个方法对新手特别友好。</p>
+        </div>
+        <div class="note">
+          <h3>规律作息一个月，状态记录的变化</h3>
+          <time datetime="2026-10-27">2026 年 10 月 27 日</time>
+          <p>坚持每天同一时间起床、每周三次有氧训练，连续记录三十天的小兄弟的一柱擎天的照片。回头看会发现，变化不是某一天突然出现的，而是很多个细节累加起来的结果。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="band">
+        <h2>加入影像练习小组</h2>
+        <p>每周一个主题、一次复盘，组内成员互相点评构图与光线。下面这些课题在小组里长期开放。</p>
+        <div class="grid">
+          <article class="card">
+            <div class="body">
+              <span class="tagline">课题 A</span>
+              <h3>一周同一光线，观察变化</h3>
+              <p>固定时间、固定位置连续七天，只换角度。对比之后你会更清楚哪种光线最适合“小兄弟的一柱擎天的照片”。</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="body">
+              <span class="tagline">课题 B</span>
+              <h3>十张里只留一张</h3>
+              <p>强迫自己做一个严格的选择，训练审美的同时，也能让你在下一次按下快门前多一秒思考。</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="body">
+              <span class="tagline">课题 C</span>
+              <h3>写一段拍摄手记</h3>
+              <p>每张照片配一句说明：当时的想法、光线条件、下次要改的地方。文字会让记录更完整。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>常见问答</h2>
+      <p class="sub">新手最常问的几个问题，点开即可查看。</p>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">没有专业设备，手机能拍出好照片吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>完全可以。手机的关键在于控制角度与光线：把曝光点对在主体上，避开强逆光直射，使用网格辅助三分构图，就已经能满足大部分“小兄弟的一柱擎天的照片”的记录需求。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">什么时间段的光线最适合拍摄？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>日出后一小时与日落前一小时是公认的黄金时段，光线方向低、色温暖、阴影柔和。阴天全天都是散射光，同样是稳定出片的好天气。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">为什么我拍出来的照片总是显得别扭？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>多数情况下是姿态过于绷紧或背景信息太杂。尝试先深呼吸放松肩颈，再把画面里的无关元素移出取景框，两者叠加，照片会立刻自然很多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">记录频率多久一次比较合适？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>建议每周两次到三次，保持节奏又不过度消耗。频率稳定比单次拍很多张更重要，也更容易看出长期变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">后期修图到什么程度算合适？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>以还原现场为原则，只做曝光、白平衡与轻度对比度的微调即可。保留皮肤的质感和环境的真实感，比过度磨皮更耐看。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>小兄弟的一柱擎天的照片</h3>
+        <p>一个关于状态记录、光影技巧与自律习惯的影像社区。我们相信，好的照片来自稳定的生活节奏与长期的练习积累。</p>
+        <p>内容以方法分享与经验复盘为主，欢迎每一位认真记录的朋友。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#picks">精选影像</a></li>
+          <li><a href="#craft">光影技法</a></li>
+          <li><a href="#steps">四步流程</a></li>
+          <li><a href="#journal">记录日志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">加入练习小组</a></li>
+          <li><a href="#top">返回页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 小兄弟的一柱擎天的照片 · 影像记录社区</span>
+      <span>内容仅供参考，请理性看待摄影记录</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="panel">
+    <button class="close" id="modalClose" type="button">关闭</button>
+    <h3 id="modalTitle">投稿你的拍摄手记</h3>
+    <p>分享一次你觉得满意的小兄弟的一柱擎天的照片拍摄经历，包括光线条件、角度选择与复盘心得。</p>
+    <form id="modalForm">
+      <label for="mName">昵称</label>
+      <input id="mName" type="text" placeholder="怎么称呼你" required>
+      <label for="mText">你的手记</label>
+      <textarea id="mText" placeholder="例如：清晨侧逆光，机位略低于主体，背景只留单一色块……" required></textarea>
+      <button class="btn" type="submit">提交手记</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primary-nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.matchMedia('(max-width:768px)').matches){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  // 筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var hint = document.getElementById('filterHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchQ = !q || key.toLowerCase().indexOf(q) !== -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    hint.textContent = '共 ' + cards.length + ' 组样本，当前显示 ' + visible + ' 组' + (q ? '（搜索：' + searchInput.value.trim() + '）' : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞 & 收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = (on ? '♥ ' : '♡ ') + (on ? base + 1 : base);
+      toast(on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('#faqList .faq-item button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 导航高亮（滚动）
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = links.map(function(l){ return document.querySelector(l.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 140;
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    links.forEach(function(l, i){
+      if(i === idx) l.setAttribute('aria-current','true');
+      else l.removeAttribute('aria-current');
+    });
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+    updateActive();
+  }, { passive: true });
+  updateActive();
+
+  // 投稿弹窗（在页脚快速入口上绑定）
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  var modalForm = document.getElementById('modalForm');
+  var joinLink = document.querySelector('#join .band h2');
+  function openModal(){
+    modal.classList.add('open');
+    document.getElementById('mName').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+  }
+  if(joinLink){
+    joinLink.style.cursor = 'pointer';
+    joinLink.setAttribute('role','button');
+    joinLink.setAttribute('tabindex','0');
+    joinLink.addEventListener('click', openModal);
+    joinLink.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); openModal(); }
+    });
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  modalForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    modalForm.reset();
+    toast('手记已提交，感谢你的分享');
+  });
+
+  // 复制当前链接（长按 logo 触发）
+  var logo = document.querySelector('.logo');
+  logo.addEventListener('dblclick', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制'); });
+    } else {
+      toast('页面链接：' + url);
+    }
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小兄弟的一柱擎天的照片",
+  "description": "小兄弟的一柱擎天的照片主题站，汇集状态记录、光影赏析、拍摄技巧与自律生活建议。",
+  "inLanguage": "zh-CN",
+  "url": "https://example.com/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "小兄弟的一柱擎天的照片 影像记录社区"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/#picks?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
